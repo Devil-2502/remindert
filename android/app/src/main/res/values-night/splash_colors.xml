@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Chế độ tối (5.1): nền xám than ấm như trong app, cùng gấu trúc ở giữa. -->
+    <color name="splash_background">#1C1B22</color>
+</resources>

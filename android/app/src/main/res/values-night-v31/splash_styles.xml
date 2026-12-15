@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 12 trở lên: màn khởi động hệ thống dùng nền xanh tím và mặt gấu trúc ReminderT.
+     Chỉ định nghĩa LaunchTheme cho API 31+; styles.xml gốc của dự án giữ nguyên. -->
+<resources>
+    <style name="LaunchTheme" parent="@android:style/Theme.Black.NoTitleBar">
+        <item name="android:windowBackground">@drawable/launch_background</item>
+        <item name="android:windowSplashScreenBackground">@color/splash_background</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_icon</item>
+    </style>
+</resources>

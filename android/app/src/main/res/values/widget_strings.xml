@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_today_name">Hôm nay</string>
+    <string name="widget_today_desc">Việc hôm nay, thêm nhanh và trạng thái tập trung</string>
+    <string name="widget_habits_name">Thói quen</string>
+    <string name="widget_habits_desc">Ghi nhận thói quen hôm nay</string>
+    <string name="widget_title_today">Hôm nay</string>
+    <string name="widget_title_habits">Thói quen hôm nay</string>
+    <string name="widget_stale">Mở app để cập nhật hôm nay</string>
+    <string name="widget_summary_open">Còn %1$d việc · %2$d xong</string>
+    <string name="widget_summary_done">Xong hết %1$d việc rồi!</string>
+    <string name="widget_summary_none">Chưa có việc hôm nay</string>
+    <string name="widget_empty">Không có việc nào đến hạn hôm nay.</string>
+    <string name="widget_add">+ Thêm nhanh</string>
+    <string name="widget_private_task">Việc (đã ẩn nội dung)</string>
+    <string name="widget_private_habit">Thói quen %1$d</string>
+    <string name="widget_focus_idle">Bắt đầu tập trung</string>
+    <string name="widget_focus_running">Đang tập trung · hết lúc %1$s</string>
+    <string name="widget_focus_ended">Phiên tập trung đã hết giờ</string>
+    <string name="widget_focus_paused">Phiên tập trung đang tạm dừng</string>
+    <string name="widget_habits_none">Hôm nay không có thói quen nào</string>
+    <string name="widget_habits_hint">Chạm để ghi nhận</string>
+    <string name="widget_mark_done">Đánh dấu xong</string>
+    <string name="widget_countdown_name">Đếm ngược</string>
+    <string name="widget_countdown_desc">Sự kiện gần nhất: sinh nhật, ngày giỗ, kỳ thi</string>
+    <string name="widget_countdown_none">Chưa có sự kiện đếm ngược</string>
+    <string name="widget_countdown_today">Hôm nay</string>
+    <string name="widget_countdown_days">%1$d ngày</string>
+    <string name="widget_private_event">Sự kiện (đã ẩn nội dung)</string>
+    <string name="widget_undo">Đã xong “%1$s” · Hoàn tác</string>
+    <string name="widget_bento_name">Bento hôm nay</string>
+    <string name="widget_bento_desc">Số việc còn lại, việc kế tiếp và nút tích xong ngay trên màn hình chính (2×2 hoặc 4×2)</string>
+    <string name="widget_bento_left">việc còn lại</string>
+    <string name="widget_bento_all_done">Xong hết rồi!</string>
+    <string name="widget_bento_done">%1$d/%2$d xong</string>
+    <string name="widget_buddy_name">Bạn đồng hành 3D</string>
+    <string name="widget_buddy_desc">Bé Tròn 3D cổ vũ và báo tiến độ ngay trên màn hình chính (2×2)</string>
+    <string name="widget_buddy_cheer">Từ tốn từng việc nhé!</string>
+    <string name="widget_buddy_done">Giỏi lắm, nghỉ ngơi nha~</string>
+    <string name="widget_buddy_idle">Chạm để ghé thăm Tròn</string>
+    <!-- 5.2: lối tắt khi nhấn giữ biểu tượng app và ô Cài đặt nhanh. -->
+    <string name="shortcut_add_short">Thêm việc</string>
+    <string name="shortcut_add_long">Thêm việc mới</string>
+    <string name="shortcut_voice_short">Nói</string>
+    <string name="shortcut_voice_long">Nói việc cần nhớ</string>
+    <string name="shortcut_note_short">Ghi chú</string>
+    <string name="shortcut_note_long">Ghi chú mới</string>
+    <string name="shortcut_focus_short">Tập trung</string>
+    <string name="shortcut_focus_long">Bắt đầu tập trung</string>
+    <string name="tile_add_label">Thêm việc</string>
+</resources>
