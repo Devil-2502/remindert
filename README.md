@@ -7,6 +7,8 @@ An offline-first task reminder, calendar planner, habit tracker, focus timer, an
 ![Platform](https://img.shields.io/badge/Platform-Android%20%7C%20iOS-3DDC84?logo=android&logoColor=white)
 ![Storage](https://img.shields.io/badge/Architecture-Offline--First%20SQLite-4A5568)
 
+**[Download APK (Android, v1.0.0)](https://github.com/Devil-2502/remindert/releases/latest)**
+
 ## Screenshots
 
 <table>
